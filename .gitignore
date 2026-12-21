@@ -1,0 +1,15 @@
+# Build output
+build/
+*.so
+*.pyd
+*.o
+*.egg-info/
+symnmf
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE files
+.idea/
+.vscode/
